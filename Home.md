@@ -384,6 +384,8 @@ The above documentation gives you an overall idea of key things necessary to get
 
 ### References
 
-    Programming SVG Elements http://tutorials.jenkov.com/svg/index.html
-    MVC Architecture for game like applications http://www.koonsolo.com/news/model-view-controller-for-games/
-    Public Github Link to the SourceCode: https://github.com/sheikirfanbasha/BricksGame.git
+- [Programming SVG Elements](http://tutorials.jenkov.com/svg/index.html)
+
+- [MVC Architecture for game like applications](http://www.koonsolo.com/news/model-view-controller-for-games/)
+
+- [Public Github Link to the SourceCode] (https://github.com/sheikirfanbasha/BricksGame.git)
