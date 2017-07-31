@@ -25,3 +25,6 @@ Welcome to the BricksGame wiki!
 [6 Conclusion]()
 
 [7 References]()
+
+## 1. Introduction
+![introduction](https://user-images.githubusercontent.com/8801972/28761118-04a480d0-75ca-11e7-8f3f-5c4aece344ea.png)
