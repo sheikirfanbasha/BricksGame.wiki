@@ -485,60 +485,7 @@ The code snippet is as follows :
 
 Having our stage ready, now its time to add life to our Game. To do so, we require few global variables and sort of custom data types which help us in keeping track of different states of each element in the Game. The following code snippet shows all such variables and datatypes used in the Game:
 
-##### Data Modal 
-
-| Tables        | Are           |
-| ------------- |:-------------:|
-| ```/Base DataTypes
- 
-function Rect(x,y,width,height){
-	this.position = {
-		x : x || 0,
-		y : y || 0
-	};
-	this.dimensions = {
-		width : width || 0,
-		height : height || 0
-	};
-}
- 
-function Vector2(x, y){
-	this.x = x || 0;
-	this.y = y || 0;
-}
- 
-function Circle(cx, cy,r){
-	this.position = new Vector2(cx,cy);
-	this.radius = r || 0;
-}
- 
- 
-//Derived DataTypes
- 
-//ball extends circle and have additional propery named velocity
-function Ball(){
-	this.velocity = new Vector2();
-}
-Ball.prototype = new Circle();
- 
-//Star Contains position and display attribute
-function Star(){
-	this.position = new Vector2();
-	this.display = "none";
-}
- 
- 
-function Brick(){
-	Rect.apply(this, arguments);
-	this.type = "normal";
-	this.isDead = false;
-	this.destroy = function(){
-		this.isDead = true;
-		//callback();
-	}
-}
-Brick.prototype = new Rect();```      | ```right-aligned``` |
-```
+##### Data Modal
 
 ```javascript
 function AudioManager(){
