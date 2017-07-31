@@ -2,29 +2,29 @@ Welcome to the BricksGame wiki!
 
 # Table of contents
 
-[1 Introduction]()
+[1 Introduction](https://github.com/sheikirfanbasha/BricksGame/wiki#1-introduction)
 
-[2 Prerequisites]()
+[2 Prerequisites](https://github.com/sheikirfanbasha/BricksGame/wiki#prerequisites)
 
-[3 Decision on Technology Stack]()
+[3 Decision on Technology Stack](https://github.com/sheikirfanbasha/BricksGame/wiki#decisions-on-technology-stack)
 
-[4 Mock Design of The Game]()
+[4 Mock Design of The Game](https://github.com/sheikirfanbasha/BricksGame/wiki#mock-designs-of-the-game)
 
-[5 Development]()
+[5 Development](https://github.com/sheikirfanbasha/BricksGame/wiki#development)
 
-[5.1 Setting up the Stage]()
+[5.1 Setting up the Stage](https://github.com/sheikirfanbasha/BricksGame/wiki#setting-up-the-stage)
 
-[5.1.1 Phase1 : Creation of Static Elements]()
+[5.1.1 Phase1 : Creation of Static Elements](https://github.com/sheikirfanbasha/BricksGame/wiki#phase1--creation-of-static-elements)
 
-[5.1.2 Phase2 : Creation of Dynamic Elements]()
+[5.1.2 Phase2 : Creation of Dynamic Elements](https://github.com/sheikirfanbasha/BricksGame/wiki#phase2--creation-of-dynamic-elements)
 
-[ 5.1.3 Phase3 : Creation of HUD Elements]()
+[ 5.1.3 Phase3 : Creation of HUD Elements](https://github.com/sheikirfanbasha/BricksGame/wiki#phase3--creation-of-hud-elements)
 
-[5.2 Setting up the Game Mechanics]()
+[5.2 Setting up the Game Mechanics](https://github.com/sheikirfanbasha/BricksGame/wiki#setting-up-the-game-mechanics)
 
-[6 Conclusion]()
+[6 Conclusion](https://github.com/sheikirfanbasha/BricksGame/wiki#conclusion)
 
-[7 References]()
+[7 References](https://github.com/sheikirfanbasha/BricksGame/wiki#references)
 
 ## 1. Introduction
 ![introduction](https://user-images.githubusercontent.com/8801972/28761118-04a480d0-75ca-11e7-8f3f-5c4aece344ea.png)
@@ -388,4 +388,4 @@ The above documentation gives you an overall idea of key things necessary to get
 
 - [MVC Architecture for game like applications](http://www.koonsolo.com/news/model-view-controller-for-games/)
 
-- [Public Github Link to the SourceCode] (https://github.com/sheikirfanbasha/BricksGame.git)
+- [Source  Code](https://github.com/sheikirfanbasha/BricksGame.git)
