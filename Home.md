@@ -338,7 +338,7 @@ The key mechanics of our game are :
 ##### Code snippet to check ball collision with paddle and walls 
 
 ```javascript
-unction checkCollisionWithWalls(ballcx,ballcy,ballRadius,wallID,wall){
+function checkCollisionWithWalls(ballcx,ballcy,ballRadius,wallID,wall){
 	var recX = wall.position.x;
 	var recY = wall.position.y;
 	var recWidth = wall.dimensions.width;
