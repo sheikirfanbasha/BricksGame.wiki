@@ -1,6 +1,27 @@
 Welcome to the BricksGame wiki!
-More info at [Bricks Game on Wiki](http://wiki.imaginea.com/Back2Front/BricksGame)
 
-### Road Map
-* Add happy smile to all the bricks and make the brick sad once destroyed
-* Add physics to bricks game using an external game engine
+# Table of contents
+
+[1 Introduction]()
+
+[2 Prerequisites]()
+
+[3 Decision on Technology Stack]()
+
+[4 Mock Design of The Game]()
+
+[5 Development]()
+
+[5.1 Setting up the Stage]()
+
+[5.1.1 Phase1 : Creation of Static Elements]()
+
+[5.1.2 Phase2 : Creation of Dynamic Elements]()
+
+[ 5.1.3 Phase3 : Creation of HUD Elements]()
+
+[5.2 Setting up the Game Mechanics]()
+
+[6 Conclusion]()
+
+[7 References]()
